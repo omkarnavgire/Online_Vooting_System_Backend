@@ -5,7 +5,7 @@ import jakarta.persistence.*;
 @Entity
 @Table(name = "candidate")
 public class Candidate {
-
+	
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;

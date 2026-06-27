@@ -26,5 +26,10 @@ public class CandidateService {
 	public void deleteCandidate(Integer id) {
 		icandidaterepo.deleteById(id);
 	}
+	
+	public List<Candidate> getResults(){
+		return icandidaterepo.findAll();
+		
+	}
 
 }

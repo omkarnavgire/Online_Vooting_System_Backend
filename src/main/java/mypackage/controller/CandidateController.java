@@ -87,4 +87,10 @@ public class CandidateController {
 		candidateservice.deleteCandidate(id);
 		return "Candidate Delete Successfully.....!👍";
 	}
+	
+	
+	@GetMapping("/results")
+	public List<Candidate> getResults() {
+	    return candidateservice.getResults();
+	}
 }
